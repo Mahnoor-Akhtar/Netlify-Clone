@@ -1,0 +1,265 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+.main
+{
+    background-image: url("/images/HeroImage.png");
+    height:650px;
+    position:relative;
+    background-size: cover;
+    background-position: center center; /* We can check it through inspect that how is it working */
+    background-repeat: no-repeat;
+    background-size: max(1280px,100vw);
+}
+
+.main .mainbox
+{
+    background-color: black;
+    height: 650px;
+    width:100%;
+    opacity: 0.8;
+    position:absolute;
+    top:0;
+    left:0;
+}
+
+nav
+{
+    display:flex;
+    height:60px;
+    justify-content: space-between;
+    align-items: center;
+    margin:auto;
+    max-width: 90vw;
+    z-index:1;
+    position:relative;
+}
+nav span img
+{
+    box-shadow:0 0 30px rgb(53, 29, 29);
+    border-radius: 20px;
+}
+
+nav button
+{
+    position:relative;
+    z-index: 1;
+    background-color: red;
+    color:white;
+    padding:10px;
+    border-radius: 5px;    
+    border:none;
+    border: 2px solid red;
+}
+
+nav button:hover
+{
+    cursor: pointer;
+    background-color: rgb(156, 5, 5);
+}
+
+.maincontent
+{
+    display:flex;
+    height: 65vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column  ;
+}
+
+.mainhero
+{
+    height: 100%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    position:relative;
+    z-index: 1;
+    color:white;
+    flex-direction: column;
+    font-family: sans-serif;
+}
+
+.mainhero span:nth-child(1)
+{
+    font-size: 2.3rem;
+    font-weight: 900;
+    margin-bottom: 20px;
+    text-align: center;
+    color: rgba(255, 255, 255, 1) !important;
+}
+
+.mainhero span:nth-child(2), span:nth-child(3)
+{
+    font-size: 1rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.emailbox
+{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    position:relative;
+    z-index:1;
+    gap:7px;
+    margin-bottom: 10px;
+}
+.emailbox input
+{
+    padding:20px;
+    width:300px;
+    border:none;
+    outline:none;
+    font-size: 1rem;
+    background-color: transparent;
+    border:2px solid green;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+}
+.emailbox button
+{
+    padding:20px;
+    background-color: red;
+    color:white;
+    border:none;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.mainTrending
+{
+    background-color: black;
+    color:white;
+    width:100%;
+    height: 300px;
+    display:flex;
+    border-top: 2px solid red;
+    position:relative;
+}
+.mainTrending img{
+    width:170px;
+    height:170px;
+    position: relative;
+    z-index:1;
+    margin:80px 20px 0 30px;
+}
+.mainTrending img:hover
+{
+    transform: scale(1.2);
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    border:1px solid red;
+}
+
+
+.enjoy
+{
+    display:flex;
+    justify-content: space-evenly;
+    background-color: black;
+    height: 350px;
+    color:white;
+    width:100%;
+}
+
+.enjoycontent
+{
+    margin-top: 90px;
+    display:flex;
+    flex-direction: column;
+}
+.span1
+{
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.span2{
+    font-size: 1rem;
+    margin-top: 20px;
+}
+
+.enjoy img
+{
+    margin-top:60px;
+        height:200px;
+        border: 1px solid white;
+}
+
+.enjoy img:hover
+{
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    border:2px solid red;
+    box-shadow: 0 0 20px red;
+}
+
+.Questions
+{
+    margin-top: 0;
+    background-color: black;
+    color:white;
+    height: 600px;
+    width:100%;
+    display:flex;
+    flex-direction: column;
+    padding:40px;
+    border-top: 2px solid red;
+}
+.Questions h2{
+    font-size: 2rem;
+    font-weight: 700;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.qbox
+{
+    display:flex;
+    flex-direction: column;
+}
+
+.q1{
+    padding:20px;
+    justify-content: space-between;
+    display:flex;
+    width:70vh;
+    height: 50px;
+    margin:10px;
+    background-color: rgb(48, 44, 44);
+}
+.q1 span
+{
+    font-size: 1.2rem;
+    font-weight: 600;
+    display:flex;
+    padding-left: 20px;
+}
+
+.footer
+{
+    height:250px;
+    background-color: black;
+    width:100%;
+    color:white;
+}
+
+.footerlinks
+{
+    display:flex;
+    justify-content: space-evenly;
+    padding-top: 40px;
+    flex-direction: row;
+}
+
+.footer h3
+{
+    align-items: center;
+    text-align: center;
+    margin-top: 40px 0 40px 0;
+    box-shadow: 0 0 20px rgb(42, 38, 38);
+}
